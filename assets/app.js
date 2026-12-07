@@ -94,7 +94,8 @@
   }
   function footer() {
     return '<footer class="foot"><div class="wrap"><div><p><strong>' + esc(CFG.name) + "</strong> offers free mental health self-checks. They are not a diagnosis and do not replace advice from a qualified professional.</p>" +
-      '<p class="small">Your answers are stored only in this browser. © ' + new Date().getFullYear() + " " + esc(CFG.name) + ".</p></div>" +
+      '<p class="small">Your answers are stored only in this browser. © ' + new Date().getFullYear() + " " + esc(CFG.name) + ".</p>" +
+      '<p class="small">Designed by <a href="https://brandingko.in" target="_blank" rel="noopener">Brandingko</a></p></div>' +
       '<nav aria-label="Footer"><a href="' + href("") + '">All tests</a><a href="' + href("blog") + '">Articles</a><a href="' + href("results") + '">My results</a><a href="' + href("help") + '">Get help</a><a href="' + href("about") + '">About, privacy and sources</a></nav></div></footer>';
   }
   function page(active, inner) {

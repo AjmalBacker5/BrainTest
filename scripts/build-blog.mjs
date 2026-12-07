@@ -116,7 +116,7 @@ function shell(inner) {
 <nav class="nav" aria-label="Main"><a href="/" class="hide-sm">Tests</a><a href="/blog/" aria-current="page">Articles</a><a href="/help/" class="help-link">Get help</a></nav>
 <button class="icon-btn" data-act="theme" aria-label="Switch colour theme">${MOON}</button></div></header>
 <main id="main" tabindex="-1">${inner}</main>
-<footer class="foot"><div class="wrap"><div><p><strong>MindBearing</strong> offers free mental health self-checks. They are not a diagnosis and do not replace advice from a qualified professional.</p><p class="small">Articles are for information only. © ${new Date().getFullYear()} MindBearing.</p></div>
+<footer class="foot"><div class="wrap"><div><p><strong>MindBearing</strong> offers free mental health self-checks. They are not a diagnosis and do not replace advice from a qualified professional.</p><p class="small">Articles are for information only. © ${new Date().getFullYear()} MindBearing.</p><p class="small">Designed by <a href="https://brandingko.in" target="_blank" rel="noopener">Brandingko</a></p></div>
 <nav aria-label="Footer"><a href="/">All tests</a><a href="/blog/">Articles</a><a href="/results/">My results</a><a href="/help/">Get help</a><a href="/about/">About, privacy and sources</a></nav></div></footer></div>
 <script src="/assets/config.js" defer></script><script src="/assets/data.js" defer></script><script src="/assets/app.js" defer></script></body></html>
 `;
